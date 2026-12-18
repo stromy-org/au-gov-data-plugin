@@ -17,6 +17,6 @@ marketplace_slug: au-gov-data-marketplace
 mcp_servers: []
 plugin_name: AU Gov Data
 plugin_slug: au-gov-data
-provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro
+provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro,antigravity
 repo_slug: au-gov-data-plugin
 version: 0.1.0

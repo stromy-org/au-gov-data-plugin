@@ -19,7 +19,7 @@ identity:
   repository: https://github.com/stromy-org/au-gov-data-plugin
   license: UNLICENSED
   keywords: []
-targets: ["openai", "codex", "claude", "cursor", "copilot", "vscode", "kiro"]
+targets: ["openai", "codex", "claude", "cursor", "copilot", "vscode", "kiro", "antigravity"]
 portable_capabilities:
   australian-government-research:
     summary: Australian government, parliament and legislation research through the AU Gov Data connector
