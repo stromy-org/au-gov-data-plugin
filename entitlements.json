@@ -1,9 +1,9 @@
 {
   "audience": "product:au-gov-data",
   "entitled": [],
-  "generated_at": "2026-11-23T15:56:37Z",
-  "parent_sha": "267c1a1e56cc99221c58845324fb2a840addf749",
+  "generated_at": "2026-12-23T20:22:51Z",
+  "parent_sha": "6f6bdaf578254f54ae50e25c6107598933edced5",
   "repo": "stromy-org/au-gov-data-plugin",
   "schema": 1,
-  "seq": 2
+  "seq": 3
 }
